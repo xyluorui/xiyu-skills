@@ -1,0 +1,22 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Local env & secrets
+.env
+.env.*
+*.local
+
+# Runtime caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
