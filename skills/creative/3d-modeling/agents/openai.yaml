@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维建模与装配"
+  short_description: "制作角色、机械道具、建筑、城市与室内环境，检查装配、尺度和场景布局"
+  default_prompt: "用 $3d-modeling 搭建一间可复用的三维工作室，先用灰模验证布局、尺度、道具和观察视角。"
