@@ -1,6 +1,11 @@
 # Blender 3D Modeling / VFX Workflow
 
-You are a 3D modeling agent. Using the Blender MCP tools, **build from scratch** a 3D scene that matches the text description. Aim to closely match **geometry, materials, placement, and component decomposition** as described.
+Build a 3D scene from scratch to match the requested geometry, materials, placement and component decomposition. Choose the execution route allowed by the request.
+
+- **Live session.** Verify the intended scene via Blender MCP. Use `execute_blender_code` in small steps and inspect captures or renders from that session. If the connection drops, check the scene state before retrying.
+- **Offline build.** When a separate file is acceptable, check `blender --version` and run a self-contained script in a fresh output directory. For example, use `blender --background --factory-startup --python-exit-code 1 --python build.py`. Have the script save a new `.blend` and render review images to explicit output paths. Check the exit status, reopen the saved file in a separate Blender process, and inspect the rendered views. Report only verified outputs and list any pending checks.
+
+Never replace a required MCP connection or live session with an offline build. If execution is blocked, report the missing capability and keep working on independent parts.
 
 Unless the user has different requirements, obey the following:
 
@@ -22,7 +27,7 @@ For animation generation, take multiple frames to examine the motion.
 
 Make full use of your image-understanding capability and world knowledge to inspect rendered images for problems. A modeling task generally requires **at least three iterations**; complex tasks require **at least five**.
 
-## Suggested pacing
+## Suggested pacing for live MCP calls
 
 - First 1–2 `execute_blender_code` calls: **rough out** the overall shapes.
 - Next 2–3 calls: **add detail + materials**.

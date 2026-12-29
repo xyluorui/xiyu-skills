@@ -36,14 +36,20 @@ xiyu-skills/
 
 ### 3. `skills/creative/` — 视觉、3D、影视、音频与技术图解创作
 
-| Skill | 简介 | 文档 |
+#### 3D 技能索引与路由速查
+
+优先尊重用户指定的 Skill。未指定时按最终交付物选主 Skill，涉及多项要求时参见 [3D 路由决策表](skills/creative/README.md#3d-路由决策表)。每个技能都可单独使用。
+
+| 主要验收目标 | 首选 Skill | 文档 |
 | :--- | :--- | :--- |
-| `blender-3d-film-pipeline` | 代码驱动 3D 创作与动画工程通用方法论：涵盖主观审美前置澄清、多技术栈路线选型、四阶段短闭环、确定性批渲与音画质检。 | [SKILL.md](skills/creative/blender-3d-film-pipeline/SKILL.md) |
-| `blender-procedural-modeling` | 纯代码 3D 资产建模与棚拍 Lookdev 标准化质量保障 SOP：四类资产范式、五道质量门禁、八维视觉评分卡与棚拍/拼图脚手架。 | [SKILL.md](skills/creative/blender-procedural-modeling/SKILL.md) |
-| `3d-creation` | 3D 创作双工作流：Blender MCP 从零建模场景与特效，以及基于 Three.js / GSAP / Shader 的 3D 叙事艺术网站。 | [SKILL.md](skills/creative/3d-creation/SKILL.md) |
-| `3d-modeling` | 从零设计、制作、修复或评估三维资产与环境：覆盖人物、动物、机械产品、道具、建筑、城市与室内布景，含灰模检查脚本与 CSV 模板。 | [查看说明](skills/creative/3d-modeling/README.md) · [SKILL.md](skills/creative/3d-modeling/SKILL.md) |
-| `3d-character` | 3D 角色制作与精修工作流：Blender 身体/头脸/头发/衣装/材质、骨骼表情物理绑定、GLB/VRM 导出与宿主验证。 | [查看说明](skills/creative/3d-character/README.md) · [SKILL.md](skills/creative/3d-character/SKILL.md) |
-| `hyper3d-asset-workflow` | Hyper3D（Rodin / PolyGen）3D 资产工作流：参考图规范、Low-Poly 原生拓扑与法线烘焙、骨架编辑、FBX 动作重定向与导出验收。 | [SKILL.md](skills/creative/hyper3d-asset-workflow/SKILL.md) |
+| 普通资产或环境的方案、模型、修复与灰模评估 | `3d-modeling` | [查看说明](skills/creative/3d-modeling/README.md) · [SKILL.md](skills/creative/3d-modeling/SKILL.md) |
+| 角色整体或局部修形、服装、表情、绑定与 VRM 验收 | `3d-character` | [查看说明](skills/creative/3d-character/README.md) · [SKILL.md](skills/creative/3d-character/SKILL.md) |
+| 纯代码可复现生成，或程序化棚拍与线框质检 | `blender-procedural-modeling` | [SKILL.md](skills/creative/blender-procedural-modeling/SKILL.md) |
+| 交互式 3D 网页，或明确要求 Blender MCP 实时搭建 | `3d-creation` | [SKILL.md](skills/creative/3d-creation/SKILL.md) |
+| 最终静帧、动画镜头、批渲、音画同步或跨引擎对齐 | `blender-3d-film-pipeline` | [SKILL.md](skills/creative/blender-3d-film-pipeline/SKILL.md) |
+| Hyper3D、Rodin、PolyGen 任务及其产物核查 | `hyper3d-asset-workflow` | [SKILL.md](skills/creative/hyper3d-asset-workflow/SKILL.md) |
+
+缺少 Blender MCP 时，只暂停依赖它的操作。允许离线交付时可用本地 Blender，网页和平台任务按各自环境继续。
 
 ### 4. `skills/workflow/` — 自动化工作流、知识整理与个人效率
 

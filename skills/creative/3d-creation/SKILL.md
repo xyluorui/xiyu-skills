@@ -1,22 +1,29 @@
 ---
 name: 3d-creation
-description: 3D 创作技能，覆盖两类任务：(1) 用 Blender MCP 从零建模 3D 场景/物体/特效（几何、材质、动画、粒子、物理模拟）；(2) 构建带 3D 元素的叙事性艺术网站（three.js / GSAP / ScrollTrigger / shader，awwwards SOTD 级视觉标准）。只要用户提到 Blender、建模、3D 场景、3D 特效、粒子系统、three.js、WebGL、滚动叙事网站、艺术网站、酷炫官网、awwwards 风格，甚至只是"做一个有 3D 效果的页面"，都应使用本技能。
+description: >-
+  当交付交互式 3D 网页、滚动叙事或 WebGL 视觉体验，或明确要求通过 Blender MCP 在实时视口从零搭建物体、场景或特效时使用，不因仅提及 Blender、建模或 Three.js 触发。
 ---
 
 # 3D Creation
 
-This skill covers two distinct workflows. Decide which one applies, then read the matching reference file before starting work:
+## Choose the workflow by the requested result
 
-| Task type | Signals | Read |
+Use this skill for interactive 3D web experiences or for building objects, scenes and effects in a live Blender session. A mention of Blender, modeling or Three.js alone does not select it. Do not automatically select it for a standalone offline asset, final still or film. When explicitly invoked for an offline build, use the Blender reference below.
+
+| Requested result | Read before starting | Verification |
 |---|---|---|
-| **Blender 3D modeling / VFX** | Blender MCP available; user wants a 3D scene, object, animation, particle/physics effect built in Blender | `references/blender-modeling.md` |
-| **3D narrative / art website** | User wants a website with 3D visuals, scroll-driven storytelling, WebGL/shader effects, award-tier aesthetics | `references/narrative-website.md`, then `references/design-principles.md` |
+| Interactive 3D page, scroll narrative, product viewer or shader demo | `references/narrative-website.md`, then `references/design-principles.md` | Test interactions and inspect browser screenshots. No Blender MCP is needed for the web workflow. |
+| Build from scratch in a specified Blender viewport via MCP | `references/blender-modeling.md` | Confirm access to the intended scene and inspect actual viewport captures or renders. |
 
-If the task mixes both (e.g. "model it in Blender then show it on a website"), read all three references.
+For a mixed request, read all three references. Either workflow can run independently. If the model is missing, continue independent web work and label any placeholder. Verify the integrated result with the real asset before claiming completion.
 
-If the task is Blender modeling / VFX and Blender MCP tools are not available, say so and stop — do not pretend the scene was built. Website tasks do not require Blender MCP.
+## When Blender MCP is unavailable
 
-## The one principle shared by both workflows
+- Check the connection and the target scene before live edits. If the user requires MCP or a specific live session, report the blocker and pause only the live operations. A separate file cannot satisfy a live edit.
+- If the task permits offline execution, verify a local Blender runtime and follow the headless steps in `references/blender-modeling.md`. Identify the result as offline output.
+- If neither route works, continue independent work such as planning or website development. Mark unexecuted scripts, missing files and unverified visuals explicitly. Never claim an unobserved scene change.
+
+## Visual verification for executed work
 
 **These outputs almost never come out right on the first try, and you cannot judge them from code alone.** You must render/screenshot the actual result, inspect it visually with your image-understanding capability, diff it against the spec, fix, and look again. Budget multiple iterations from the start:
 
